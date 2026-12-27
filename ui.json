@@ -1,0 +1,225 @@
+{
+  "qlinkGroups": "columns",
+  "style": {
+    "background": "ff0b0e16",
+    "accent": "ff28e8ff",
+    "text": "fff4f8ff",
+    "muted": "ff94a3b8"
+  },
+  "pages": [
+    {
+      "name": "SYNTH",
+      "background": "ambient_bg_main.png",
+      "controls": [
+        {
+          "param": "RUN MODE",
+          "widget": "knob"
+        },
+        {
+          "param": "MODEL",
+          "widget": "knob"
+        },
+        {
+          "param": "RINGS MODE",
+          "widget": "knob"
+        },
+        {
+          "param": "WAVE",
+          "widget": "knob"
+        },
+        {
+          "param": "RATE",
+          "widget": "knob"
+        },
+        {
+          "param": "TIMBRE",
+          "widget": "knob"
+        },
+        {
+          "param": "STRUCTURE",
+          "widget": "knob"
+        },
+        {
+          "param": "SUB OCT",
+          "widget": "knob"
+        },
+        {
+          "param": "LOOP PROB",
+          "widget": "knob"
+        },
+        {
+          "param": "HARMONICS",
+          "widget": "knob"
+        },
+        {
+          "param": "BRIGHTNESS",
+          "widget": "knob"
+        },
+        {
+          "param": "SUB CUTOFF",
+          "widget": "knob"
+        },
+        {
+          "param": "SCALE",
+          "widget": "knob"
+        },
+        {
+          "param": "MORPH",
+          "widget": "knob"
+        },
+        {
+          "param": "DAMPING",
+          "widget": "knob"
+        },
+        {
+          "param": "SUB RES",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "MIX/MOD",
+      "background": "ambient_bg_mixmod.png",
+      "controls": [
+        {
+          "param": "PLAITS VOL",
+          "widget": "knob"
+        },
+        {
+          "param": "VOICES",
+          "widget": "knob"
+        },
+        {
+          "param": "STRUM POS",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO SPEED",
+          "widget": "knob"
+        },
+        {
+          "param": "RINGS VOL",
+          "widget": "knob"
+        },
+        {
+          "param": "LOOP LEN",
+          "widget": "knob"
+        },
+        {
+          "param": "GLIDE",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO DEPTH",
+          "widget": "knob"
+        },
+        {
+          "param": "SUB VOL",
+          "widget": "knob"
+        },
+        {
+          "param": "NOTE RANGE",
+          "widget": "knob"
+        },
+        {
+          "param": "SUB FM",
+          "widget": "knob"
+        },
+        {
+          "param": "TONE",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "NOISE BED",
+          "widget": "knob"
+        },
+        {
+          "param": "TRIG BIAS",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "JITTER",
+          "widget": "knob"
+        },
+        {
+          "param": "OUT LEVEL",
+          "widget": "knob",
+          "polarity": "bipolar"
+        }
+      ]
+    },
+    {
+      "name": "SPACE FX",
+      "background": "ambient_bg_extra.png",
+      "controls": [
+        {
+          "param": "FREEZE",
+          "widget": "switch"
+        },
+        {
+          "param": "CLOUD DENS",
+          "widget": "knob"
+        },
+        {
+          "param": "REVERB",
+          "widget": "knob"
+        },
+        {
+          "param": "SHIMMER",
+          "widget": "knob"
+        },
+        {
+          "param": "CLOUDS MIX",
+          "widget": "knob"
+        },
+        {
+          "param": "GRAIN PITCH",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "REV DECAY",
+          "widget": "knob"
+        },
+        {
+          "param": "CHORUS",
+          "widget": "knob"
+        },
+        {
+          "param": "CLOUD POS",
+          "widget": "knob"
+        },
+        {
+          "param": "CLOUDS FB",
+          "widget": "knob"
+        },
+        {
+          "param": "REV MOD",
+          "widget": "knob"
+        },
+        {
+          "param": "STEREO WIDTH",
+          "widget": "knob"
+        },
+        {
+          "param": "CLOUD SIZE",
+          "widget": "knob"
+        },
+        {
+          "param": "CLOUDS DIFF",
+          "widget": "knob"
+        },
+        {
+          "param": "REV DAMP",
+          "widget": "knob"
+        },
+        {
+          "param": "TAPE DRIVE",
+          "widget": "knob"
+        }
+      ]
+    }
+  ]
+}

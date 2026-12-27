@@ -1,0 +1,12 @@
+{
+  "name": "LuthenBox",
+  "manufacturer": "DLKRaw",
+  "uid": "LTBx",
+  "kind": "instrument",
+  "version": "1.0.1",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "file32": "VST/luthenbox-arm32.so",
+  "file64": "VST/luthenbox-arm64.so",
+  "description": "Generative ambient synth with a clocked sequencer, macro oscillator, modal resonator and sub, with 25 presets."
+}
