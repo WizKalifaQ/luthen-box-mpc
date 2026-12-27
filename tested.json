@@ -1,8 +1,8 @@
-{
-  "plugin": "luthenbox",
-  "version": "1.0.1",
-  "hardware": "Akai MPC Live II",
-  "mpc_os": "3.10.1",
-  "tested_by": "DLKRaw",
-  "notes": "Tested standalone on Akai MPC Live II (arm64) under MPC OS 3.10.1."
-}
+[
+  {
+    "version": "1.0.1",
+    "device": "MPC Live II",
+    "firmware": "3.10.1",
+    "date": "2026-12-27"
+  }
+]
