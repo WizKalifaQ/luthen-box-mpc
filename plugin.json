@@ -3,7 +3,7 @@
   "manufacturer": "DLKRaw",
   "uid": "LTBx",
   "kind": "instrument",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "numInputs": 0,
   "numOutputs": 2,
   "file32": "VST/luthenbox-arm32.so",
